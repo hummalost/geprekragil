@@ -1,0 +1,79 @@
+  <!-- index.html -->
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayam Geprek Anugrah</title>
+    <link rel="shortcut icon" href="assets/img/logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="assets/style/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <div class="logo">Ayam Geprek <span class="blue">Anugrah</span></div>
+        <nav>
+          <ul>
+            <li><a href="#" class="active">Beranda</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#maps">Maps</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Siap Kepedesan?</h1>
+        <h2>Geprek Sekali Ketagihan Berkali Kali!</h2>
+        <p>Kriuk gurih, sambal nendang — kombinasi sempurna yang bikin makan jadi pengalaman tak terlupakan.</p>
+        <div class="buttons">
+          <a href="#menu" class="btn outline">Explores now!</a>
+        </div>
+        <div class="socials">
+          <a href="https://wa.me/62895321428236" target="blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/ayamgeprekanugrah" target="blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@ayamgeprekanugrah" target="blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <a href="login.php"><img src="assets/img/Logo.png" alt="Logo Ayam Geprek Anugrah" /></a>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <h1>Menu</h1>
+      <img class="menu-img-1" src="assets/img/menu-1.jpeg" alt="menu-1">
+      <img class="menu-img-2" src="assets/img/menu-2.jpeg" alt="">
+    </section>
+
+    <section class="maps" id="maps">
+      <div class="maps-text">
+        <h1>Pedasnya Nunggu Kamu Di Sini!</h1>
+        <p><i>Buka di Google Maps!</i> </p>
+      </div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.774739932967!2d107.60385407356532!3d-6.917512467701976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e7a3092a4aab%3A0x1cb2a01b2ca615d!2sAyam%20Geprek%20Anugrah!5e0!3m2!1sid!2sid!4v1763061549955!5m2!1sid!2sid" width="550" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <script>
+  const slides = document.querySelector('.slides');
+  const slideCount = document.querySelectorAll('.slide').length;
+  let index = 0;
+
+  document.querySelector('.next').addEventListener('click', () => {
+    index = (index + 1) % slideCount;
+    slides.style.transform = `translateX(-${index * 100}%)`;
+  });
+
+  document.querySelector('.prev').addEventListener('click', () => {
+    index = (index - 1 + slideCount) % slideCount;
+    slides.style.transform = `translateX(-${index * 100}%)`;
+  });
+</script>
+
+  </body>
+  </html>
